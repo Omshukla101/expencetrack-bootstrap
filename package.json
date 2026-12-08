@@ -1,0 +1,19 @@
+{
+  "name": "expencetrack-bootstrap",
+  "version": "1.0.0",
+  "description": "Expense Tracker connected to Express, Sequelize, and MySQL backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.1",
+    "sequelize": "^6.37.8"
+  }
+}

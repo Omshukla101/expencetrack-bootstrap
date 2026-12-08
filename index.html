@@ -28,7 +28,7 @@
         <div class="card shadow-sm">
             <div class="card-body">
 
-                <h4 class="card-title mb-4">Add Expense</h4>
+                <h4 id="formTitle" class="card-title mb-4">Add Expense</h4>
 
                 <form id="expenseForm">
 
@@ -57,6 +57,7 @@
                             class="form-control"
                             placeholder="Enter amount"
                             min="1"
+                            step="any"
                             required
                         >
                     </div>
@@ -68,6 +69,20 @@
                     >
                         Add Expense
                     </button>
+
+                    <button
+                        type="button"
+                        id="cancelEditBtn"
+                        class="btn btn-secondary ms-2 d-none"
+                    >
+                        Cancel
+                    </button>
+
+                    <div
+                        id="statusMessage"
+                        class="alert d-none mt-3 mb-0"
+                        role="alert"
+                    ></div>
 
                 </form>
 
